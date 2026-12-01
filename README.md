@@ -3,6 +3,9 @@
 
 **Machine Learning Engineer | Applied AI | LLM Applications**
 
+<details>
+<summary>Profile</summary> 
+ 
 Applied AI Scientist and ML Researcher with 10+ years of experience developing and deploying machine learning and language-model systems in real-world, high-stakes environments. Research focuses on deployment-constrained learning—leveraging rich or privileged context during training while enabling reliable inference from sparse inputs at deployment. Methodological contributions published in *AI & Society* (2027), *International Journal of Medical Informatics* (2026), *Journal of the American Heart Association* (2021), and *The Lancet Digital Health* (2020), with complementary expertise in external validation, calibration, subgroup performance, and distribution-shift analysis.
 
 Experienced across the applied research lifecycle, from problem framing and literature synthesis to model development, fine-tuning, experimentation, ablation studies, error analysis, and delivery of production ML services. Extending this foundation into LLM applications, retrieval-augmented generation (RAG), generative AI evaluation, and agentic workflows, including LangGraph-based orchestration.
@@ -11,9 +14,11 @@ Combines production ML expertise with deep Responsible AI experience, including 
 
 Core capabilities: Applied AI research; deployment-constrained learning; ML and LLM development; RAG; agentic AI and workflow orchestration; generative AI evaluation; Responsible AI and LLM governance; model validation and reliability.
 
+</details>
+
 ---
 
-### Live applications
+## Live applications
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -21,11 +26,11 @@ Core capabilities: Applied AI research; deployment-constrained learning; ML and 
 | **[LISTEN](https://lisatwyw.github.io/LISTEN-prototype)** | Real-time public health misinformation surveillance. Ingests social data, applies LLM/NLP processing, surfaces trends through an interactive interface. | Python, LLM APIs, NLP, Streamlit, cloud deployment |
 | **[Refugee Watch](https://tcw1470-refugee-watch.share.connect.posit.cloud/Fit_DeepAR)** | Interactive forecasting application with model fitting and visualization layer. | Python, time-series modelling, Posit Cloud |
 
-### Selected engineering work
+## Selected works 
 
 **[SMRVIS](https://github.com/lisatwyw/smrvis)** — 1st place, CVPR 2023 Workshop on Deep Learning in Ultrasound Image Analysis. Containerized inference pipeline with modular code structure, Docker/Docker Compose, model weights, and reproducible inference scripts.
 
-**[SAFER Framework](https://doi.org/...)**: Responsible LLM deployment framework, accepted at *AI & Society* (Jan 2027). Practical guardrails for LLM use in resource-constrained and compliance-sensitive settings.
+**[SAFER Framework](https://link.springer.com/search?query=*&sortBy=relevance&search-within=Journal&facet-journal-id=146)**: Responsible LLM deployment framework, accepted at *AI & Society* (Jan 2027). Practical guardrails for LLM use in resource-constrained and compliance-sensitive settings.
 
 ### Stack
 
