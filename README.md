@@ -17,8 +17,8 @@ Core capabilities: Applied AI research; deployment-constrained learning; ML and 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[RAGAS-demo](https://lisatwyw.github.io/RAGAS-demo/)** | Practical demos exploring RAG, AI agents, workflow orchestration, and evaluation using LangChain, LangGraph, LangSmith, and RAGAS | Python, LLM APIs, NLP, Streamlit, cloud deployment |
-| **[LISTEN](https://listen2mpox.streamlit.app/)** | Real-time public health misinformation surveillance. Ingests social data, applies LLM/NLP processing, surfaces trends through an interactive interface. | Python, LLM APIs, NLP, Streamlit, cloud deployment |
+| **[RAGAS-demo](https://lisatwyw.github.io/RAGAS-demo)** | Practical demos exploring RAG, AI agents, workflow orchestration, and evaluation using LangChain, LangGraph, LangSmith, and RAGAS | Python, LLM APIs, NLP, Streamlit, cloud deployment |
+| **[LISTEN](https://lisatwyw.github.io/LISTEN-prototype)** | Real-time public health misinformation surveillance. Ingests social data, applies LLM/NLP processing, surfaces trends through an interactive interface. | Python, LLM APIs, NLP, Streamlit, cloud deployment |
 | **[Refugee Watch](https://tcw1470-refugee-watch.share.connect.posit.cloud/Fit_DeepAR)** | Interactive forecasting application with model fitting and visualization layer. | Python, time-series modelling, Posit Cloud |
 
 ### Selected engineering work
