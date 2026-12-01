@@ -43,6 +43,8 @@ PhD, Computer Science (Simon Fraser University). Published in *The Lancet Digita
 
 <summary>.</summary>
 
+<br/>
+
 # Jekyll themes
 
 ## ```jekyll-theme-tactile```
@@ -55,5 +57,7 @@ PhD, Computer Science (Simon Fraser University). Published in *The Lancet Digita
 <img width="799" height="591" alt="image" src="https://github.com/user-attachments/assets/d7ca22e5-6438-4f60-8336-ad92b4f256a0" />
 
 
+
+<br/>
 
 </details>
