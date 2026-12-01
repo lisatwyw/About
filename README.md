@@ -28,6 +28,8 @@ Core capabilities: Applied AI research; deployment-constrained learning; ML and 
 
 ## Selected works 
 
+**DrivenData** — "Best Null Hypothesis" Unsupervised Wisdom competition 2023  
+
 **[SMRVIS](https://github.com/lisatwyw/smrvis)** — 1st place, CVPR 2023 Workshop on Deep Learning in Ultrasound Image Analysis. Containerized inference pipeline with modular code structure, Docker/Docker Compose, model weights, and reproducible inference scripts.
 
 **[SAFER Framework](https://link.springer.com/search?query=*&sortBy=relevance&search-within=Journal&facet-journal-id=146)**: Responsible LLM deployment framework, accepted at *AI & Society* (Jan 2027). Practical guardrails for LLM use in resource-constrained and compliance-sensitive settings.
