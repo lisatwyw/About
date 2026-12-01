@@ -1,7 +1,7 @@
  
 # Lisa YW Tang, PhD
 
-**Machine Learning Engineer | Applied AI | LLM Applications**
+Senior Scientist | AI Leadership | Applied AI Research | Healthcare & Social Services Innovation
 
 <details>
 <summary>Profile</summary> 
