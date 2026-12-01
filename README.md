@@ -14,6 +14,18 @@ Combines production ML expertise with deep Responsible AI experience, including 
 
 Core capabilities: Applied AI research; deployment-constrained learning; ML and LLM development; RAG; agentic AI and workflow orchestration; generative AI evaluation; Responsible AI and LLM governance; model validation and reliability.
 
+
+
+# Technical Skills
+
+- **AI & LLM Technologies:** OpenAI API, Anthropic API, Hugging Face, LangChain, LangGraph, RAG, Agentic AI
+- **Machine Learning & Research:** Python, PyTorch, scikit-learn, model development, fine-tuning, experimentation, model evaluation
+- **AI Engineering & Deployment:** FastAPI, Docker, Streamlit, Git
+- **Data & Infrastructure:** PostgreSQL, Supabase, Google Cloud Platform (GCP), Microsoft Azure
+- **Responsible AI & Evaluation:** RAGAS, generative AI evaluation, model validation, AI governance, LLM oversight
+
+
+
 </details>
 
 ---
@@ -34,11 +46,7 @@ Core capabilities: Applied AI research; deployment-constrained learning; ML and 
 
 **[SAFER Framework](https://link.springer.com/search?query=*&sortBy=relevance&search-within=Journal&facet-journal-id=146)**: Responsible LLM deployment framework, accepted at *AI & Society* (Jan 2027). Practical guardrails for LLM use in resource-constrained and compliance-sensitive settings.
 
-### Stack
-
-`Python` `PyTorch` `scikit-learn` `OpenAI API` `Anthropic API` `Hugging Face` `LangChain (working)` `FastAPI (working)` `PostgreSQL` `SQL` `Docker` `Git` `GCP` `Azure` `Streamlit` `Supabase`
-
-### Background
+## Background
 
 PhD, Computer Science (Simon Fraser University). Published in *The Lancet Digital Health*, *Circulation*, *IEEE TMI*, *Medical Image Analysis*, and *AI & Society*. Research Ethics Board member, UBC and BC Cancer.
 
