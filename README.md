@@ -17,13 +17,13 @@ Core capabilities: Applied AI research; deployment-constrained learning; ML and 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[RAGAS-demo](https://lisatwyw-ragas-demo.share.connect.posit.cloud/)** | Practical demos exploring RAG, AI agents, workflow orchestration, and evaluation using LangChain, LangGraph, LangSmith, and RAGAS | Python, LLM APIs, NLP, Streamlit, cloud deployment |
+| **[RAGAS-demo](https://lisatwyw.github.io/RAGAS-demo/)** | Practical demos exploring RAG, AI agents, workflow orchestration, and evaluation using LangChain, LangGraph, LangSmith, and RAGAS | Python, LLM APIs, NLP, Streamlit, cloud deployment |
 | **[LISTEN](https://listen2mpox.streamlit.app/)** | Real-time public health misinformation surveillance. Ingests social data, applies LLM/NLP processing, surfaces trends through an interactive interface. | Python, LLM APIs, NLP, Streamlit, cloud deployment |
 | **[Refugee Watch](https://tcw1470-refugee-watch.share.connect.posit.cloud/Fit_DeepAR)** | Interactive forecasting application with model fitting and visualization layer. | Python, time-series modelling, Posit Cloud |
 
 ### Selected engineering work
 
-**[smrvis](https://github.com/lisatwyw/smrvis)** — 1st place, CVPR 2023 Workshop on Deep Learning in Ultrasound Image Analysis. Containerized inference pipeline with modular code structure, Docker/Docker Compose, model weights, and reproducible inference scripts.
+**[SMRVIS](https://github.com/lisatwyw/smrvis)** — 1st place, CVPR 2023 Workshop on Deep Learning in Ultrasound Image Analysis. Containerized inference pipeline with modular code structure, Docker/Docker Compose, model weights, and reproducible inference scripts.
 
 **[SAFER Framework](https://doi.org/...)**: Responsible LLM deployment framework, accepted at *AI & Society* (Jan 2027). Practical guardrails for LLM use in resource-constrained and compliance-sensitive settings.
 
